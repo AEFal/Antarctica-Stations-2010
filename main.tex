@@ -1,0 +1,469 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+
+%%Changing the font 
+\usepackage[T1]{fontenc}
+%\fontfamily{lmss}\selectfont %this is Latin Modern Sans Serif
+%\fontfamily{phv}\selectfont %this is Helvetica 
+%\fontfamily{lmr}\selectfont %this is Latin Modern Roman
+
+%% Adding extra packages that used to use previously 
+\usepackage{tabularx} % extra features for tabular environment
+\usepackage{amsmath}  % improve math presentation
+\usepackage{graphicx} % takes care of graphic including machinery
+\usepackage{float}
+\usepackage[margin=1in,letterpaper]{geometry} % decreases margins
+\usepackage{cite} % takes care of citations
+\usepackage[final]{hyperref} % adds hyper links inside the generated pdf file
+\usepackage{physics}
+\usepackage{physics}
+\usepackage{subcaption} % for subfigure environment
+
+\usepackage{csquotes}
+
+\hypersetup{
+	colorlinks=true,       % false: boxed links; true: colored links
+	linkcolor=black,        % color of internal links
+	citecolor=black,        % color of links to bibliography
+	filecolor=black,     % color of file links
+	urlcolor=black        
+}
+
+\usepackage{pdfpages}
+\usepackage{url} 
+\usepackage{setspace}
+\doublespacing
+%% End extras
+
+
+\title{Antarctica Stations Data}
+\author{Alicia Fallows}
+\date{September 2025}
+
+\begin{document}
+
+
+\maketitle
+
+%% Adding in the abstract section 
+\begin{abstract}
+    Test abstract
+\end{abstract}
+\clearpage %% I want my abstract to be on a page then the tabel of contents to start the following page 
+
+%%Table of contents
+\tableofcontents
+\addcontentsline{toc}{section}{Table of contents}
+\thispagestyle{empty}
+\cleardoublepage
+
+
+%%Adding in the introduction section
+\section{Introduction}
+
+WIP - NOTES FOR NOW
+
+
+Frequencies used 
+4.5-10GHz (i 0-3 ?)
+10-16GHz (i 4-7 ?)
+4.5-17.5GHz (i 8-11 ?) ? %check this with Rosie, if so need to redo graphs to sort the titles 
+
+
+\begin{itemize}
+    \item First peak antenna
+    \item Orange > metal plate snow surface
+    \item Blue  > no metal plate snow surface > first return at snow/air interface, then in one with flooding shows return higher in snowpack due to flooding? Whereas in one without flooding coincident with the orange at snow/air interface and second return coincident with snow/ice interface?
+    \item Red  > metal plate ice surface
+    \item Green > no metal plate ice surface
+    \item 
+\end{itemize}
+
+Details on methodology used can be found in %Willatt 2010, add citation.
+Diagram of the set-up of radar shots taken is included in Figure \ref{fig:radarshots}.
+
+\begin{figure} [h]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Screenshot 2025-09-19 at 12.20.16.png}
+    \caption{Enter Caption}
+    \label{fig:radarshots}
+\end{figure}
+
+
+
+%%Adding in another section
+\section {Station 10 Data}
+Figures showing the returns from snow pit sites, 1, 3, 5, 6, 7, 8, 9, 10 and 11 are included in this section, to investigate the potential impact of site specific geophysical features on the radar returns. 
+
+The following notes are taken from field notes during the campaign:
+
+\begin{itemize}
+    \item Site 1: "Flooded snow 'soggy bottom' with much drier, powderier snow on top. No obstacles. When the snow was dug out of the hole it quickly re-filled with water to ~5cm level. ~19cm powdery snow, 12.5cm wet snow and 2.5cm water, diagram in notes" "also refl from top of water?"
+    \item Site 3: "prob. More layers there than we saw and velocity in depth hoar layer not known"
+    \item Site 4: "v complex geomery, difficult to see anything!"
+    \item Site 5: "uneven ice layer? "
+    \item Site 6: complicated
+    \item Site 7: average wetness for all sites used as a reading could not be taken
+    \item Site 11: good example in both bands
+   \end{itemize}
+ No specific comments for Sites 8, 9, or 10 were left. 
+
+Site 1 is of particular interest in this context for its flooded base. Figure \ref{fig:floodedpit} shows this pit as well as the depth measurements taken.
+
+\begin{figure} [h]
+    \centering
+    \includegraphics[width=0.5\linewidth]{image (1).png}
+    \caption{Enter Caption}
+    \label{fig:floodedpit}
+\end{figure}
+
+Beginning with site 11, Figure \ref{Site11}, noted for being a good example in both frequency bands of the expected returns, we see a strong return from the all shots (though dominated by the red line in this graph) at 1.5m taken to be the antenna. Following this, by looking at Figures \ref{fig:g} and \ref{fig:h}, we have taken a zoomed in axis to omit the first antenna return and focus in on features of interest. The strongest first return in orange can be taken as the first shot, a metal plate on the snow surface therefore representing the snow/air interface. The other strong return in red can again be attributed the metal plate, this time after scraping the snow and being placed on the ice surface, therefore representing the snow/ice interface. Here we also see good coincident returns in blue and green respectively, in both frequencies. These are attributed to shots taken without metal plates. The blue line represents the shot taken at the snow surface without a metal plate, therefore we see two peaks particularly clear in the lower frequency, firstly of the air/snow interface and then the snow/ice interface. Whereas the green line represents the shot taken once snow had been cleared, without a metal plate, and therefore has one single strong return presumably from the ice surface. 
+It is promising that here the Blue and Orange peaks are coincident, and the Red, Green and 2nd Blue peaks are coincident, suggesting the radar returns match well for this snow pit to the examples where the metal plate was used.
+
+
+In contrast, studying the returns in Figure \ref{fig:a}, taken from the first pit, we see that the blue peak is shifted higher in the snowpack.
+
+
+
+\begin{figure} [h]
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S11_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:e}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S11_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:f}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S11_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:g}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S11_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:h}
+ \end{subfigure}
+
+ \caption{SITE 11 - }
+ \label{Site11}
+
+\end{figure}
+
+
+
+\begin{figure} [h]
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S1_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:a}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S1_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:b}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S1_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:c}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S1_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:d}
+ \end{subfigure}
+
+ \caption{SITE 1 - Flooding present}
+ \label{Label}
+
+\end{figure}
+
+\begin{figure}
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S3_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:e}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S3_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:f}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S3_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:g}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S3_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:h}
+ \end{subfigure}
+
+ \caption{SITE 3 - }
+ \label{Label}
+
+\end{figure}
+
+
+
+\begin{figure}
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S4_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:e}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S4_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:f}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S4_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:g}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S4_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:h}
+ \end{subfigure}
+
+ \caption{SITE 4 - }
+ \label{Label}
+
+\end{figure}
+
+
+\begin{figure}
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S5_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:e}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S5_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:f}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S5_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:g}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S5_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:h}
+ \end{subfigure}
+
+ \caption{SITE 5 - }
+ \label{Label}
+
+\end{figure}
+
+
+\begin{figure}
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S6_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:e}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S6_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:f}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S6_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:g}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S6_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:h}
+ \end{subfigure}
+
+ \caption{SITE 6 - }
+ \label{Label}
+
+\end{figure}
+
+
+
+\begin{figure}
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S7_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:e}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S7_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:f}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S7_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:g}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S7_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:h}
+ \end{subfigure}
+
+ \caption{SITE 7 - }
+ \label{Label}
+
+\end{figure}
+
+
+
+\begin{figure}
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S8_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:e}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S8_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:f}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S8_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:g}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S8_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:h}
+ \end{subfigure}
+
+ \caption{SITE 8 - }
+ \label{Label}
+
+\end{figure}
+
+
+
+\begin{figure}
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S9_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:e}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S9_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:f}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S9_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:g}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S9_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:h}
+ \end{subfigure}
+
+ \caption{SITE 9 - }
+ \label{Label}
+
+\end{figure}
+
+
+\begin{figure}
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S10_0-3_FullAxis_Power.png}
+     \caption{\dots}
+     \label{fig:e}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S10_0-3_Power.png}
+     \caption{\dots}
+     \label{fig:f}
+ \end{subfigure}
+ 
+ \medskip
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S10_4-7_Power.png}
+     \caption{\dots}
+     \label{fig:g}
+ \end{subfigure}
+ \hfill
+ \begin{subfigure}{0.49\textwidth}
+     \includegraphics[width=\textwidth]{S10_8-11_Power.png}
+     \caption{\dots}
+     \label{fig:h}
+ \end{subfigure}
+
+ \caption{SITE 10 - }
+ \label{Label}
+
+\end{figure}
+
+
+ 
+
+
+
+
+
+ %%Example equation needs to be added
+% $$ M(a_1\ket{\uparrow}+a_2\ket{\downarrow})= % a_1M\ket{\uparrow}+a_2M\ket{\downarrow}= a_1\ket{\uparrow}+a_2\ket{\downarrow}.  $$
+ 
+
+%%References 
+\addcontentsline{toc}{section}{References}
+\bibliographystyle{apalike}
+\bibliography{} %%upload and link bibliography from e.g. Mendeley
+
+
+
+\end{document}
